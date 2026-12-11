@@ -1,7 +1,6 @@
 #
-
-Estudante de Ciências da Computação 
- 
+Estudante de Ciências da Computação pela Universidade Rural do Rio de Janeiro.
+Nova Iguaçu
 #
 
 <img align="right" alt="" height="190px" src="./src/edgerunners.gif">
