@@ -1,8 +1,4 @@
-<div align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=F1F1F1¢er=true&vCenter=true&random=false&width=524&lines=%E2%8A%B9+PERFIL+DO+PEDRO+%CB%99%E1%B5%95%CB%99+%E2%8A%B9+" alt="Typing SVG">
-  </a>
-</div>
+<h2 align="center">PERFIL DO PEDRO</h2>
 
 #
 
@@ -106,5 +102,4 @@ Estudante de ciencias da compuatção
 <br/>
 
 <div align="center">
-  <img src="https://ghchart.rshah.org/216e39/pedrohhhzz" alt="Gráfico de Contribuições do GitHub" width="100%" />
-</div>
+  <img src="
