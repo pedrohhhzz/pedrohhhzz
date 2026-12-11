@@ -108,4 +108,3 @@ Estudante de ciencias da compuatção
 <div align="center">
   <img src="https://ghchart.rshah.org/216e39/pedrohhhzz" alt="Gráfico de Contribuições do GitHub" width="100%" />
 </div>
-
