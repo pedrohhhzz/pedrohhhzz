@@ -79,8 +79,6 @@ Nova Iguaçu
   />
 </p>
 
-<br clear="both"/>
-<br/>
 
 <div align="center">
   <img src="https://ghchart.rshah.org/216e39/pedrohhhzz" alt="Gráfico de Contribuições do GitHub" width="100%" />
