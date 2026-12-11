@@ -1,5 +1,3 @@
-<h2 align="center">PERFIL DO PEDRO</h2>
-
 #
 
 Estudante de ciencias da compuatção 
