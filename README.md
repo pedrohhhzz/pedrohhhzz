@@ -1,7 +1,5 @@
-#
 Estudante de Ciências da Computação pela Universidade Rural do Rio de Janeiro.
-Nova Iguaçu
-#
+
 
 <img align="right" alt="" height="190px" src="./src/edgerunners.gif">
 
@@ -79,7 +77,3 @@ Nova Iguaçu
   />
 </p>
 
-
-<div align="center">
-  <img src="https://ghchart.rshah.org/216e39/pedrohhhzz" alt="Gráfico de Contribuições do GitHub" width="100%" />
-</div>
