@@ -1,6 +1,6 @@
 #
 
-Estudante de ciencias da compuatção 
+Estudante de Ciências da Computação 
  
 #
 
@@ -50,8 +50,6 @@ Estudante de ciencias da compuatção
     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" 
 />
 
-
-
 <img
     align="left"
     alt="Vercel"
@@ -69,16 +67,16 @@ Estudante de ciencias da compuatção
   <img 
     align="left" 
     alt="GitHub Stats" 
-    height="200" 
+    height="180" 
     style="padding-right: 10px;" 
-    src="https://github-readme-stats-two-omega-43.vercel.app/api?username=pedrohhhzz&show_icons=true&locale=pt-br&commits_year=2026&hide=contribs&cache_seconds=21600&bg_color=000000&title_color=ffffff&text_color=ffffff&icon_color=ffffff&border_color=ffffff&ring_color=ffffff&custom_title=My%20GitHub%20Statistics"
+    src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=pedrohhhzz&theme=github_dark"
   />
 
   <img 
     align="left" 
-    alt="GitHub Stats" 
-    height="200" 
-    src="https://github-readme-stats-two-omega-43.vercel.app/api/top-langs/?username=pedrohhhzz&layout=compact&custom_title=Stack&langs_count=8&bg_color=000000&title_color=ffffff&text_color=ffffff&icon_color=ffffff&border_color=ffffff&ring_color=ffffff" 
+    alt="Top Languages" 
+    height="180" 
+    src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=pedrohhhzz&theme=github_dark" 
   />
 </p>
 
@@ -86,4 +84,5 @@ Estudante de ciencias da compuatção
 <br/>
 
 <div align="center">
-  <img src="
+  <img src="https://ghchart.rshah.org/216e39/pedrohhhzz" alt="Gráfico de Contribuições do GitHub" width="100%" />
+</div>
